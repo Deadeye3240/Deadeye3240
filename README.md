@@ -1,4 +1,4 @@
-# Hi — I'm Dylan (aka Deadeye3240) 👋
+# Hi — I'm Dylan (aka Deadeye3240) 
 
 Linux user, security enthusiast, and builder of practical tools for working with large datasets and ethical testing. I create small, focused utilities that solve real problems: safe tooling for huge files, simple Nmap helpers, and other automation scripts I use every day.
 
